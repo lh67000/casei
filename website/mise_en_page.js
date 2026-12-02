@@ -141,7 +141,7 @@ async function selectMolecule(key, li) {
     <a href="${CSV_SIGMA_HF_DIR}${f}.csv" download>[HF csv]</a><br>
     Download the full dataset of this website:
     <a href="${CSV_FULL_DATASET_IP_CORR}" download>[IP corrected csv]</a>
-    <a href="${CSV_FULL_DATASET_HF}" download>[dataset HF]</a>
+    <a href="${CSV_FULL_DATASET_HF}" download>[HF csv]</a>
 `;
 
   document.getElementById("DL_pyscf").innerHTML = `

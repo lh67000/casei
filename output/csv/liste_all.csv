@@ -69,7 +69,6 @@ Difluoromethane_CH2F2;Difluoromethane;CH2F2;C(F)F;difluoromethane_ch2f2.svg;difl
 Fluoroform_CHF3;Fluoroform;CHF3;C(F)(F)F;fluoroform_chf3.svg;fluoroform_chf3.pdf;metadata/fluoroform_chf3.csv;sigma/fluoroform_chf3.csv;True;174;0;2.14.0;25.7;0.089;34.8;False
 Tetrafluoromethane_CF4;Tetrafluoromethane;CF4;C(F)(F)(F)F;tetrafluoromethane_cf4.svg;tetrafluoromethane_cf4.pdf;metadata/tetrafluoromethane_cf4.csv;sigma/tetrafluoromethane_cf4.csv;True;197;0;2.14.0;28.0;0.2;37.2;False
 Bromomethane_CH3Br;Bromomethane;CH3Br;CBr;bromomethane_ch3br.svg;bromomethane_ch3br.pdf;metadata/bromomethane_ch3br.csv;sigma/bromomethane_ch3br.csv;True;133;0;2.14.0;9.7;0.04;18.0;False
-Iodomethane_CH3I;Iodomethane;CH3I;CI;iodomethane_ch3i.svg;iodomethane_ch3i.pdf;metadata/iodomethane_ch3i.csv;sigma/iodomethane_ch3i.csv;True;88;0;2.14.0;10.7;0.195;18.8;False
 Vinyl_chloride_C2H3Cl;Vinyl Chloride;C2H3Cl;C=CCl;vinyl_chloride_c2h3cl.svg;vinyl_chloride_c2h3cl.pdf;metadata/vinyl_chloride_c2h3cl.csv;sigma/vinyl_chloride_c2h3cl.csv;True;170;0;2.14.0;13.4;0.045;21.8;False
 Trichloroethylene_C2HCl3;Trichloroethylene;C2HCl3;C(=C(Cl)Cl)Cl;trichloroethylene_c2hcl3.svg;trichloroethylene_c2hcl3.pdf;metadata/trichloroethylene_c2hcl3.csv;sigma/trichloroethylene_c2hcl3.csv;True;226;0;2.14.0;41.9;0.144;50.6;False
 Tetrachloroethylene_C2Cl4;Tetrachloroethylene;C2Cl4;C(=C(Cl)Cl)(Cl)Cl;tetrachloroethylene_c2cl4.svg;tetrachloroethylene_c2cl4.pdf;metadata/tetrachloroethylene_c2cl4.csv;sigma/tetrachloroethylene_c2cl4.csv;True;254;0;2.14.0;135.7;0.065;145.1;False
